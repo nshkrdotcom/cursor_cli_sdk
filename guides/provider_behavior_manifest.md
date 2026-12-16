@@ -54,4 +54,4 @@ Behavior evidence for `cursor_cli_sdk` and the Cursor Agent CLI (`agent`).
 | `mix run examples/promotion_path/sdk_direct_cursor.exs` | Produced `CURSOR_SDK_DIRECT_OK` |
 
 Transcript:
-`~/p/g/n/trinity_framework/tmp/crucible_cleanup/transcripts/phase12_phase3_sdk_live_pre_asm.log`
+`../trinity_framework/tmp/crucible_cleanup/transcripts/phase12_phase3_sdk_live_pre_asm.log`
