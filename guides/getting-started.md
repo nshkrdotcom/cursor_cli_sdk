@@ -73,11 +73,11 @@ mix run examples/simple_stream.exs
 mix run examples/promotion_path/sdk_direct_cursor.exs
 ```
 
-For live credentials in this workspace, use the shared wrapper:
+With provider credentials configured, run:
 
 ```bash
-~/scripts/with_bash_secrets mix run examples/simple_stream.exs
-~/scripts/with_bash_secrets bash examples/run_all.sh
+mix run examples/simple_stream.exs
+bash examples/run_all.sh
 ```
 
 The HexDocs Examples page is sourced from

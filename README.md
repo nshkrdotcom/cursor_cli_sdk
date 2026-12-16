@@ -146,7 +146,7 @@ Enum.to_list(events)
 Run the SDK-owned example suite with:
 
 ```bash
-~/scripts/with_bash_secrets bash examples/run_all.sh
+bash examples/run_all.sh
 ```
 
 See [Examples](examples/README.md) for the full inventory. These are direct SDK

@@ -49,9 +49,9 @@ Behavior evidence for `cursor_cli_sdk` and the Cursor Agent CLI (`agent`).
 
 | Command | Result |
 | --- | --- |
-| `~/scripts/with_bash_secrets mix test.live` | Green |
-| `~/scripts/with_bash_secrets mix run examples/simple_stream.exs` | Produced `CURSOR_SDK_EXAMPLE_OK` |
-| `~/scripts/with_bash_secrets mix run examples/promotion_path/sdk_direct_cursor.exs` | Produced `CURSOR_SDK_DIRECT_OK` |
+| `mix test.live` | Green |
+| `mix run examples/simple_stream.exs` | Produced `CURSOR_SDK_EXAMPLE_OK` |
+| `mix run examples/promotion_path/sdk_direct_cursor.exs` | Produced `CURSOR_SDK_DIRECT_OK` |
 
 Transcript:
 `~/p/g/n/trinity_framework/tmp/crucible_cleanup/transcripts/phase12_phase3_sdk_live_pre_asm.log`

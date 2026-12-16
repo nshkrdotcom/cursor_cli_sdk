@@ -24,12 +24,12 @@ Live tests require the real `agent` binary and credentials:
 mix test.live
 ```
 
-In the shared workspace, run through the secrets wrapper:
+With provider credentials configured, run:
 
 ```bash
-~/scripts/with_bash_secrets mix test.live
-~/scripts/with_bash_secrets mix run examples/simple_stream.exs
-~/scripts/with_bash_secrets mix run examples/promotion_path/sdk_direct_cursor.exs
+mix test.live
+mix run examples/simple_stream.exs
+mix run examples/promotion_path/sdk_direct_cursor.exs
 ```
 
 ## Fixtures
