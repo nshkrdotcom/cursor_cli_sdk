@@ -49,11 +49,11 @@ defmodule CursorCliSdk.MixProject do
 
   defp deps do
     [
-      workspace_dep({:cli_subprocess_core, "~> 0.9.5"}),
+      workspace_dep({:cli_subprocess_core, "~> 0.11.0"}),
       {:jason, "~> 1.4.5"},
-      {:zoi, "~> 0.19.0"},
-      {:ex_doc, "~> 0.40.4", only: :dev, runtime: false},
-      {:dialyxir, "~> 1.4.8", only: [:dev, :test], runtime: false},
+      {:zoi, "~> 0.19.0 or ~> 0.20.1"},
+      {:ex_doc, "~> 0.40.5", only: :dev, runtime: false},
+      {:dialyxir, "~> 1.4.9", only: [:dev, :test], runtime: false},
       {:credo, "~> 1.7.19", only: [:dev, :test], runtime: false}
     ]
   end

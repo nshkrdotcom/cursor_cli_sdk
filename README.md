@@ -66,7 +66,7 @@ standalone options. Authenticate with Cursor's CLI login flow or materialize
 `CURSOR_API_KEY` through `CursorCliSdk.Options.api_key`, `Options.env`, or a
 governed launch authority.
 
-The package depends on `cli_subprocess_core ~> 0.9.5`. That lower package must
+The package depends on `cli_subprocess_core ~> 0.11.0`. That lower package must
 be available before a Hex-only installation can resolve.
 
 ## Authentication
